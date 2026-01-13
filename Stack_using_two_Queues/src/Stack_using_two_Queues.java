@@ -79,9 +79,9 @@ public class Stack_using_two_Queues {
 
     private void swap()
     {
-        Queue<Integer>  temp = q2;
-        q2 = q1;
-        q1 = temp;
+        Queue<Integer>  temp = q1;
+        q1 = q2;
+        q2 = temp;
     }
 
     private void push(int n) {
@@ -119,15 +119,15 @@ public class Stack_using_two_Queues {
         System.out.println("Peeked: " + stack.peek());
 
 
-        stack.pop();
-        stack.pop();
+        System.out.println("Popped: " + stack.pop());
+        System.out.println("Popped: " + stack.pop());
         stack.push(4);
         stack.push(5);
         System.out.println("Peeked: " + stack.peek());
-        stack.pop();
+        System.out.println("Popped: " + stack.pop());
         System.out.println("Peeked: " + stack.peek());
-        stack.pop();
-        stack.pop();
+        System.out.println("Popped: " + stack.pop());
+        System.out.println("Popped: " + stack.pop());
         System.out.println("Peeked: " + stack.peek());
         System.out.println("Stack is Empty: " + stack.isEmpty());
     }
